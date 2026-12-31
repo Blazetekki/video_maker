@@ -1,0 +1,29 @@
+{
+  "shots": [
+    {
+      "id": 1,
+      "duration": 5,
+      "prompt": "A slow eerie intro glides through a snow\u2011covered pine forest under cold blue moonlight, detailed hand\u2011painted trees and subtle film grain. In the distance a remote wooden cabin with a single crimson paper lantern glows, rendered in traditional 1990s Japanese cel animation style with expressive ink outlines and deep shadows. The lone samurai in dark indigo kimono, weathered hakama, and straw travelling cloak is barely visible among the trees, maintaining visual consistency."
+    },
+    {
+      "id": 2,
+      "duration": 5,
+      "prompt": "The wooden cabin door creaks open by itself, revealing the interior lit by the crimson lantern. The lone samurai in dark indigo kimono, weathered hakama, and straw travelling cloak stands solemnly outside, while the terrifying humanoid cursed yokai surrounded by black smoke and faint red energy begins to materialize, all depicted in hand\u2011drawn 2D anime with deep shadows and subtle grain."
+    },
+    {
+      "id": 3,
+      "duration": 5,
+      "prompt": "The terrifying humanoid cursed yokai fully emerges, black smoke swirling and faint red energy pulsing around it. The lone samurai in dark indigo kimono, weathered hakama, and straw travelling cloak slowly draws his katana, the blade catching the lantern's red light. Traditional 1990s cel animation style emphasizes expressive outlines and cold moonlit ambience."
+    },
+    {
+      "id": 4,
+      "duration": 5,
+      "prompt": "Close\u2011up of the samurai's hand as he draws the katana, the steel reflecting the crimson lantern glow. The terrifying humanoid cursed yokai looms behind, black smoke and red energy swirling. Hand\u2011painted background shows the cabin interior, deep shadows, and subtle film grain, keeping the samurai's dark indigo kimono, weathered hakama, and straw travelling cloak consistent."
+    },
+    {
+      "id": 5,
+      "duration": 5,
+      "prompt": "Final confrontation: the lone samurai in dark indigo kimono, weathered hakama, and straw travelling cloak faces the approaching terrifying humanoid cursed yokai. The yokai's glowing red eyes stare back, surrounded by black smoke and faint red energy. The scene is rendered in detailed 1990s hand\u2011drawn cel animation, with cold blue moonlight, deep shadows, and a cinematic 16:9 composition."
+    }
+  ]
+}
